@@ -101,11 +101,11 @@ def build_id_to_classname(team_to_class, schools_csv=SCHOOLS_CSV):
         "430": "Russellville",
         "469": "Sweet Springs with Malta Bend",
         "156": "Paris with Faith Walk, Madison",
-        "206": "Vashon with Miller Career Academy",
+        "131": "Miller Career Academy with Vashon",
         "953": "Battle with Columbia Independent",
-        "189": "Roosevelt with Carnahan",
-        "479": "University Academy Charter with Maplewood-Richmond Hts.",
-        "806": "Southeast with Central (Kansas City)",
+        "479": "University Academy Charter with Ewing Marion Kauffman",
+        "96": "Knob Noster with Leeton",
+        "417": "Pleasant Hope with Halfway",
     }
  
     df = pd.read_csv(schools_csv)
