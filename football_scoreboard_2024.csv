@@ -1,5 +1,4 @@
 Date,Home Team,Home Score,Away Team,Away Score
-2024-08-29,Principia with Whitfield,13,Clayton with Brentwood,21
 2024-08-29,Eureka,26,Francis Howell,7
 2024-08-29,Hazelwood East,49,Hazelwood West,12
 2024-08-29,McCluer,38,Jennings,0
@@ -33,7 +32,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-08-30,Scott City,22,East Prairie,0
 2024-08-30,Fulton,7,Eldon,35
 2024-08-30,Belton,41,Excelsior Springs,23
-2024-08-30,Forsyth,30,Father Tolton,0
+2024-08-30,Forsyth,30,Father Tolton with Calvary Lutheran,0
 2024-08-30,Rolla,6,Festus,20
 2024-08-30,Kearney,21,Fort Osage,0
 2024-08-30,Orchard Farm,35,Ft. Zumwalt East,24
@@ -63,7 +62,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-08-30,Francis Howell Central,19,Liberty (Wentzville),35
 2024-08-30,Blue Springs South,20,Liberty North,21
 2024-08-30,Willow Springs,13,Lincoln,32
-2024-08-30,University Academy Charter with Ewing Marion Kauffman,6,Lincoln College Prep,0
+2024-08-30,University Academy Charter,6,Lincoln College Prep,0
 2024-08-30,Cuba,39,Linn,0
 2024-08-30,Reeds Spring,8,Logan-Rogersville,0
 2024-08-30,Scotland County,29,Louisiana,6
@@ -73,7 +72,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-08-30,Putnam County,7,Marceline,33
 2024-08-30,Hickman,21,Marquette,31
 2024-08-30,Parkview,0,Marshfield,12
-2024-08-30,Gallatin with Tri-County,30,Maysville with Winston,27
 2024-08-30,Lamar,32,McDonald County,29
 2024-08-30,Fox,34,Mehlville,6
 2024-08-30,Centralia,16,Mexico,20
@@ -85,7 +83,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-08-30,Monett,22,Nevada,44
 2024-08-30,Republic,14,Nixa,49
 2024-08-30,Farmington,17,North County,24
-2024-08-30,Battle with Columbia Independent,14,North Kansas City,34
 2024-08-30,Butler,30,North Platte,20
 2024-08-30,Lindbergh,24,Oakville,21
 2024-08-30,Bolivar,0,Osage,35
@@ -122,12 +119,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-08-30,Summit Christian Academy,28,St. Michael the Archangel,35
 2024-08-30,Ste. Genevieve,0,St. Vincent,53
 2024-08-30,Oak Park,28,Staley,21
-2024-08-30,Marionville,36,Stockton with Sheldon,14
+2024-08-30,Marionville,36,Stockton,14
 2024-08-30,Holt,31,Timberland,6
 2024-08-30,California,7,Tipton,40
 2024-08-30,Brookfield,35,Trenton,14
 2024-08-30,Washington,41,Union,12
-2024-08-30,Westran,13,Van-Far,44
+2024-08-30,Westran,13,Van-Far with Community,44
 2024-08-30,Webster Groves,26,Vianney,49
 2024-08-30,Smith-Cotton,26,Warrensburg,42
 2024-08-30,Wright City,7,Warrenton,17
@@ -137,13 +134,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-08-30,Ft. Zumwalt South,31,Winfield,15
 2024-08-31,East Buchanan,55,Central (Kansas City),14
 2024-08-31,Cabool,0,El Dorado Springs,34
-2024-08-31,Miller Career Academy with Vashon,8,Hazelwood Central,22
 2024-08-31,Central (Park Hills),22,Owensville,13
 2024-08-31,Jefferson (Festus),33,Priory,16
-2024-08-31,Confluence Prep Academy Charter with Grand Center Arts Charter,6,Roosevelt,12
 2024-08-31,Washington,41,Union,12
 2024-09-05,John Burroughs,23,Jennings,6
-2024-09-05,University Academy Charter with Ewing Marion Kauffman,8,KIPP KC Legacy,12
+2024-09-05,University Academy Charter,8,KIPP KC Legacy,12
 2024-09-05,Blair Oaks,28,Lutheran North,58
 2024-09-05,Hazelwood East,48,Parkway Central,0
 2024-09-05,Owensville,0,St. Francis Borgia,46
@@ -152,12 +147,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-06,Windsor (Imperial),40,Affton,6
 2024-09-06,Nevada,21,Aurora,7
 2024-09-06,Logan-Rogersville,14,Ava,22
-2024-09-06,Capital City,42,Battle with Columbia Independent,18
 2024-09-06,Fort Osage,21,Belton,0
 2024-09-06,Central (St. Joseph),21,Benton,14
 2024-09-06,Palmyra,12,Bowling Green,58
 2024-09-06,Camdenton,14,Branson,35
-2024-09-06,Maysville with Winston,0,Brookfield,46
 2024-09-06,Sherwood,34,Butler,28
 2024-09-06,Lutheran South,42,Cabool,20
 2024-09-06,Ozark,6,Carthage,42
@@ -172,7 +165,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-06,Penney,56,Crest Ridge with Chilhowee,8
 2024-09-06,Louisiana,16,Crystal City,42
 2024-09-06,Clever,29,Cuba,28
-2024-09-06,Perryville,31,DeSoto,28
+2024-09-06,Perryville,31,DeSoto with Kingston,28
 2024-09-06,Sikeston,7,Dexter,49
 2024-09-06,Savannah,20,East Buchanan,0
 2024-09-06,Ash Grove,14,El Dorado Springs,6
@@ -180,7 +173,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-06,Marquette,14,Eureka,37
 2024-09-06,Central (Springfield),0,Fair Grove,49
 2024-09-06,St. Clair,22,Farmington,28
-2024-09-06,Father Tolton,48,Fayette,13
+2024-09-06,Father Tolton with Calvary Lutheran,48,Fayette,13
 2024-09-06,Marionville,28,Forsyth,22
 2024-09-06,Festus,34,Francis Howell Central,14
 2024-09-06,St. Charles,34,Francis Howell North,30
@@ -191,7 +184,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-06,California,14,Fulton,0
 2024-09-06,Marceline,41,Gallatin with Tri-County,12
 2024-09-06,Platte County,52,Grain Valley,21
-2024-09-06,Bayless with Hancock,6,Grandview (Hillsboro),25
 2024-09-06,Clark County,6,Harrisburg,28
 2024-09-06,Bolivar,29,Harrisonville,28
 2024-09-06,Lafayette (Wildwood),35,Hazelwood Central,0
@@ -225,7 +217,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-06,Lexington,8,Mid-Buchanan,42
 2024-09-06,Lone Jack with Kingsville,7,Midway,46
 2024-09-06,North Platte,24,Milan,47
-2024-09-06,Stockton with Sheldon,48,Miller,20
+2024-09-06,Stockton,48,Miller,20
 2024-09-06,Osage,39,Moberly,6
 2024-09-06,Monroe City,58,Montgomery County,18
 2024-09-06,Kickapoo,27,Neosho,40
@@ -247,7 +239,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-06,Marshfield,27,Reeds Spring,20
 2024-09-06,Waynesville,9,Republic,35
 2024-09-06,Lafayette (St. Joseph),0,Richmond,30
-2024-09-06,Van-Far,66,Russellville,20
+2024-09-06,Van-Far with Community,66,Sarcoxie,20
 2024-09-06,Potosi,46,Salem,19
 2024-09-06,Highland,8,Scotland County,29
 2024-09-06,Kelly,13,Scott City,35
@@ -275,21 +267,19 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-06,Parkview,6,West Plains,43
 2024-09-06,Glendale,19,Willard,21
 2024-09-06,Ruskin,34,William Chrisman,26
-2024-09-06,Pleasant Hope with Halfway,32,Willow Springs,79
 2024-09-06,Cole Camp,7,Windsor,49
 2024-09-06,Excelsior Springs,14,Winnetonka,7
 2024-09-06,Winfield,28,Wright City,44
-2024-09-07,University Academy Charter with Ewing Marion Kauffman,8,KIPP KC Legacy,12
+2024-09-07,University Academy Charter,8,KIPP KC Legacy,12
 2024-09-07,Parkway West,55,McCluer,36
 2024-09-07,De Smet Jesuit,28,MICDS,6
 2024-09-07,Gateway,35,Roosevelt,0
-2024-09-07,Miller Career Academy with Vashon,44,Soldan International Studies with Sumner,0
 2024-09-07,Duchesne,38,Veritas Christian Academy,0
 2024-09-07,Liberty (Mountain View),22,West Platte,14
 2024-09-12,Central (Park Hills),42,Fredericktown,34
 2024-09-12,University City,6,Ft. Zumwalt East,32
 2024-09-12,Mehlville,25,Hazelwood West,38
-2024-09-13,Stockton with Sheldon,18,Ash Grove,0
+2024-09-13,Stockton,18,Ash Grove,0
 2024-09-13,Mountain Grove,12,Ava,20
 2024-09-13,Raytown,30,Belton,27
 2024-09-13,Osage,0,Blair Oaks,42
@@ -310,13 +300,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-13,Malden,20,Charleston,54
 2024-09-13,Centralia,44,Clark County,8
 2024-09-13,Summit Christian Academy,24,Clinton,21
-2024-09-13,Bayless with Hancock,34,Crystal City,30
 2024-09-13,Central (New Madrid County),0,Dexter,40
 2024-09-13,Cassville,21,East Newton,42
 2024-09-13,Chaffee,21,East Prairie,52
 2024-09-13,Hazelwood Central,0,Eureka,37
 2024-09-13,North Kansas City,38,Excelsior Springs,0
-2024-09-13,Duchesne,7,Father Tolton,56
+2024-09-13,Duchesne,7,Father Tolton with Calvary Lutheran,56
 2024-09-13,Hollister,14,Forsyth,36
 2024-09-13,Platte County,28,Fort Osage,13
 2024-09-13,Cardinal Ritter,42,Francis Howell,6
@@ -328,7 +317,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-13,Boonville,34,Hallsville,32
 2024-09-13,Center,14,Harrisonville,55
 2024-09-13,McCluer,0,Hazelwood East,35
-2024-09-13,Battle with Columbia Independent,6,Helias Catholic,42
 2024-09-13,Jefferson (Festus),35,Herculaneum,7
 2024-09-13,Brookfield,62,Highland,0
 2024-09-13,West Plains,35,Hillcrest,7
@@ -349,12 +337,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-13,Windsor,53,Linn,0
 2024-09-13,Carrollton,35,Lone Jack with Kingsville,16
 2024-09-13,John Burroughs,7,Lutheran North,54
-2024-09-13,Soldan International Studies with Sumner,0,Lutheran St. Charles,52
 2024-09-13,South Harrison,38,Marceline,37
 2024-09-13,Skyline,6,Marionville,54
 2024-09-13,Chillicothe,0,Maryville,42
-2024-09-13,Milan,27,Maysville with Winston,0
-2024-09-13,Russellville,14,Midway,36
+2024-09-13,Sarcoxie,14,Midway,36
 2024-09-13,Warrensburg,35,Moberly,14
 2024-09-13,Aurora,26,Monett,18
 2024-09-13,South Shelby,44,Monroe City,22
@@ -362,7 +348,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-13,Seneca,42,Nevada,0
 2024-09-13,Joplin,0,Nixa,49
 2024-09-13,Montgomery County,18,North Callaway,30
-2024-09-13,DeSoto,14,North County,42
+2024-09-13,DeSoto with Kingston,14,North County,42
 2024-09-13,Lathrop,20,North Platte,26
 2024-09-13,Seckman,41,Northwest (Cedar Hill),7
 2024-09-13,Park Hill South,17,Oak Park,37
@@ -379,10 +365,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-13,West Platte,23,Penney,22
 2024-09-13,St. Vincent,29,Perryville,25
 2024-09-13,Oak Grove,21,Pleasant Hill,18
-2024-09-13,El Dorado Springs,52,Pleasant Hope with Halfway,6
 2024-09-13,Gallatin with Tri-County,34,Polo,12
 2024-09-13,Farmington,36,Poplar Bluff,33
-2024-09-13,Confluence Prep Academy Charter with Grand Center Arts Charter,0,Portageville,37
 2024-09-13,Valle Catholic,61,Potosi,7
 2024-09-13,Clever,14,Reeds Spring,26
 2024-09-13,Marshall,27,Richmond,49
@@ -411,7 +395,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-13,Hannibal,29,Troy Buchanan,35
 2024-09-13,Van Horn,21,Truman,35
 2024-09-13,Sullivan,35,Union,14
-2024-09-13,Louisiana,0,Van-Far,24
+2024-09-13,Louisiana,0,Van-Far with Community,24
 2024-09-13,Butler,14,Versailles,22
 2024-09-13,Liberty (Wentzville),35,Warrenton,40
 2024-09-13,Lafayette County,16,Warsaw,21
@@ -427,17 +411,15 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-14,Fox,19,Ritenour,6
 2024-09-14,Kelly,0,Rolla,48
 2024-09-14,Jennings,20,Roosevelt,0
-2024-09-14,Northeast (Kansas City),12,University Academy Charter with Ewing Marion Kauffman,60
+2024-09-14,Northeast (Kansas City),12,University Academy Charter,60
 2024-09-14,MICDS,42,Westminster Christian Academy,7
-2024-09-16,Principia with Whitfield,26,Affton,32
 2024-09-19,Miller,12,Diamond,8
 2024-09-19,Francis Howell,42,Francis Howell North,7
 2024-09-19,Lindbergh,24,Hazelwood Central,0
-2024-09-20,Russellville,34,Affton,22
+2024-09-20,Sarcoxie,34,Affton,22
 2024-09-20,Pierce City,20,Ash Grove,22
 2024-09-20,Lafayette County,42,Aurora,21
 2024-09-20,Liberty (Mountain View),34,Ava,12
-2024-09-20,Perryville,52,Bayless with Hancock,14
 2024-09-20,Southern Boone,3,Boonville,13
 2024-09-20,West Plains,21,Branson,46
 2024-09-20,Polo,20,Brookfield,54
@@ -452,7 +434,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-20,Cameron,26,Chillicothe,28
 2024-09-20,Forsyth,26,Clever,27
 2024-09-20,Crest Ridge with Chilhowee,47,Cole Camp,21
-2024-09-20,Confluence Prep Academy Charter with Grand Center Arts Charter,27,Crystal City,16
 2024-09-20,Christian Brothers College,38,De Smet Jesuit,14
 2024-09-20,St. Francis Borgia,58,Duchesne,0
 2024-09-20,North Platte,7,East Buchanan,13
@@ -461,7 +442,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-20,Versailles,8,El Dorado Springs,49
 2024-09-20,Hollister,6,Fair Grove,50
 2024-09-20,Westran,34,Fayette,21
-2024-09-20,DeSoto,6,Festus,56
+2024-09-20,DeSoto with Kingston,6,Festus,56
 2024-09-20,Truman,19,Fort Osage,41
 2024-09-20,Eureka,27,Fox,0
 2024-09-20,Valle Catholic,61,Fredericktown,20
@@ -473,7 +454,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-20,Belton,20,Grandview,38
 2024-09-20,Salisbury,30,Harrisburg,36
 2024-09-20,Ladue Horton Watkins,7,Hazelwood East,35
-2024-09-20,Battle with Columbia Independent,20,Hickman,34
 2024-09-20,North County,14,Hillsboro,35
 2024-09-20,Lincoln,6,Holden,42
 2024-09-20,St. Charles,20,Holt,33
@@ -496,7 +476,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-20,SLUH,56,Lutheran St. Charles,14
 2024-09-20,Hallsville,46,Macon,15
 2024-09-20,Central (Springfield),6,Marionville,60
-2024-09-20,Van-Far,28,Mark Twain,26
+2024-09-20,Van-Far with Community,28,Mark Twain,26
 2024-09-20,Parkway North,39,Marquette,7
 2024-09-20,Hillcrest,7,Marshfield,28
 2024-09-20,Nevada,15,McDonald County,10
@@ -524,10 +504,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-20,St. Michael the Archangel,20,Pembroke Hill,34
 2024-09-20,Lawson,15,Penney,29
 2024-09-20,Clinton,15,Pleasant Hill,42
-2024-09-20,Central (Kansas City),44,Pleasant Hope with Halfway,56
 2024-09-20,Central (Cape Girardeau),49,Poplar Bluff,6
 2024-09-20,Scott City,28,Portageville,24
-2024-09-20,Maysville with Winston,8,Putnam County,36
 2024-09-20,Blue Springs South,51,Raymore-Peculiar,12
 2024-09-20,Excelsior Springs,13,Raytown,19
 2024-09-20,Kickapoo,17,Republic,49
@@ -548,10 +526,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-20,Herculaneum,7,St. Vincent,47
 2024-09-20,Blue Springs,41,Staley,16
 2024-09-20,Potosi,7,Ste. Genevieve,28
-2024-09-20,Sarcoxie,21,Stockton with Sheldon,49
+2024-09-20,Sarcoxie,21,Stockton,49
 2024-09-20,Buffalo,20,Strafford,42
 2024-09-20,St. Clair,21,Sullivan,7
-2024-09-20,Father Tolton,43,Summit Christian Academy,23
+2024-09-20,Father Tolton with Calvary Lutheran,43,Summit Christian Academy,23
 2024-09-20,Salem,0,Thayer,68
 2024-09-20,Windsor,0,Tipton,18
 2024-09-20,Timberland,0,Troy Buchanan,42
@@ -566,24 +544,19 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-20,Lebanon,46,Willard,12
 2024-09-20,Clayton with Brentwood,32,Windsor (Imperial),34
 2024-09-20,Raytown South,24,Winnetonka,20
-2024-09-21,Miller Career Academy with Vashon,2,Gateway,16
 2024-09-21,Central (New Madrid County),6,Hermann,27
 2024-09-21,Rockwood Summit,43,McCluer,6
 2024-09-21,Kirkwood,65,McCluer North,0
 2024-09-21,Jennings,14,Normandy Collaborative,6
-2024-09-21,Grandview (Hillsboro),46,Principia with Whitfield,23
 2024-09-21,Pattonville,43,Ritenour,37
 2024-09-21,University City,14,Riverview Gardens,22
-2024-09-21,Soldan International Studies with Sumner,0,Roosevelt,36
-2024-09-21,Benton,0,University Academy Charter with Ewing Marion Kauffman,16
+2024-09-21,Benton,0,University Academy Charter,16
 2024-09-26,Parkway North,0,Hazelwood East,7
-2024-09-26,Bayless with Hancock,26,Jefferson (Festus),35
 2024-09-26,Affton,28,Jennings,34
 2024-09-26,Glendale,14,Kickapoo,27
 2024-09-26,Ava,60,Salem,18
 2024-09-27,Butler,0,Adrian,32
 2024-09-27,Seneca,56,Aurora,14
-2024-09-27,Camdenton,20,Battle with Columbia Independent,0
 2024-09-27,Platte County,42,Belton,7
 2024-09-27,Savannah,54,Benton,6
 2024-09-27,Boonville,0,Blair Oaks,62
@@ -602,9 +575,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-27,Odessa,52,Center,0
 2024-09-27,St. Dominic,0,Central (Cape Girardeau),47
 2024-09-27,Ste. Genevieve,34,Central (Park Hills),40
-2024-09-27,Stockton with Sheldon,34,Central (Springfield),7
+2024-09-27,Stockton,34,Central (Springfield),7
 2024-09-27,Liberty,62,Central (St. Joseph),34
-2024-09-27,Principia with Whitfield,14,Chaffee,6
 2024-09-27,Portageville,12,Charleston,34
 2024-09-27,SLUH,0,Christian Brothers College,41
 2024-09-27,Monroe City,24,Clark County,6
@@ -612,7 +584,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-27,Midway,32,Crest Ridge with Chilhowee,8
 2024-09-27,Herculaneum,6,Cuba,30
 2024-09-27,Vianney,14,De Smet Jesuit,62
-2024-09-27,Windsor (Imperial),30,DeSoto,52
+2024-09-27,Windsor (Imperial),30,DeSoto with Kingston,52
 2024-09-27,Marionville,52,Diamond,16
 2024-09-27,Kennett,0,East Prairie,52
 2024-09-27,Hallsville,38,Eldon,29
@@ -656,7 +628,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-27,Scott City,34,Malden,6
 2024-09-27,Hazelwood Central,6,Marquette,28
 2024-09-27,Kirksville,40,Marshall,0
-2024-09-27,Marceline,21,Maysville with Winston,13
 2024-09-27,Ash Grove,28,Miller,22
 2024-09-27,McDonald County,27,Monett,40
 2024-09-27,East Newton,7,Nevada,28
@@ -679,11 +650,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-27,Strafford,35,Reeds Spring,26
 2024-09-27,Fox,14,Rockwood Summit,38
 2024-09-27,North County,24,Rolla,20
-2024-09-27,South Callaway,45,Russellville,20
+2024-09-27,South Callaway,45,Sarcoxie,20
 2024-09-27,Scotland County,0,Salisbury,32
 2024-09-27,El Dorado Springs,35,Sarcoxie,50
 2024-09-27,Oakville,0,Seckman,30
-2024-09-27,Pleasant Hope with Halfway,12,Sherwood,52
 2024-09-27,Hickman,42,Smith-Cotton,22
 2024-09-27,Orchard Farm,24,St. Charles,21
 2024-09-27,Union,7,St. Clair,41
@@ -695,8 +665,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-27,South Harrison,36,Trenton,28
 2024-09-27,Caruthersville,7,Valle Catholic,37
 2024-09-27,Lincoln College Prep,6,Van Horn,23
-2024-09-27,Montgomery County,7,Van-Far,34
-2024-09-27,Confluence Prep Academy Charter with Grand Center Arts Charter,48,Veritas Christian Academy,7
+2024-09-27,Montgomery County,7,Van-Far with Community,34
 2024-09-27,Warsaw,42,Versailles,0
 2024-09-27,Pleasant Hill,21,Warrensburg,14
 2024-09-27,St. Charles West,14,Warrenton,42
@@ -705,7 +674,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-27,Neosho,28,Webb City,34
 2024-09-27,Mehlville,28,Webster Groves,23
 2024-09-27,Logan-Rogersville,7,West Plains,41
-2024-09-27,Father Tolton,63,West Platte,35
+2024-09-27,Father Tolton with Calvary Lutheran,63,West Platte,35
 2024-09-27,Carthage,49,Willard,14
 2024-09-27,Truman,7,William Chrisman,34
 2024-09-27,Liberty (Mountain View),50,Willow Springs,0
@@ -721,17 +690,15 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-09-28,MICDS,29,John Burroughs,0
 2024-09-28,St. Michael the Archangel,23,KIPP KC Legacy,6
 2024-09-28,McCluer North,11,McCluer,8
-2024-09-28,Lutheran St. Charles,27,Miller Career Academy with Vashon,26
 2024-09-28,Normandy Collaborative,6,Riverview Gardens,34
 2024-09-28,St. Francis Borgia,53,Roosevelt,6
-2024-09-28,Pembroke Hill,28,University Academy Charter with Ewing Marion Kauffman,22
+2024-09-28,Pembroke Hill,28,University Academy Charter,22
 2024-09-28,Priory,13,Westminster Christian Academy,47
 2024-10-03,Marquette,24,Hazelwood East,17
 2024-10-03,Kickapoo,13,Nixa,48
 2024-10-03,Central (Springfield),0,Parkview,48
 2024-10-03,Veritas Christian Academy,0,Wright City,45
 2024-10-04,Houston,7,Ava,43
-2024-10-04,Smith-Cotton,24,Battle with Columbia Independent,21
 2024-10-04,Rockhurst,13,Blue Springs,30
 2024-10-04,Lee's Summit North,36,Blue Springs South,28
 2024-10-04,California,7,Boonville,21
@@ -742,7 +709,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-04,Jackson,42,Central (Cape Girardeau),6
 2024-10-04,Potosi,26,Central (Park Hills),34
 2024-10-04,Highland,26,Centralia,80
-2024-10-04,Confluence Prep Academy Charter with Grand Center Arts Charter,22,Chaffee,16
 2024-10-04,De Smet Jesuit,44,Chaminade College Prep,7
 2024-10-04,Butler,40,Cole Camp,6
 2024-10-04,Lone Jack with Kingsville,36,Crest Ridge with Chilhowee,52
@@ -752,11 +718,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-04,Monett,44,East Newton,26
 2024-10-04,Rockwood Summit,7,Eureka,36
 2024-10-04,Raytown South,27,Excelsior Springs,7
-2024-10-04,St. Francis Borgia,24,Father Tolton,14
+2024-10-04,St. Francis Borgia,24,Father Tolton with Calvary Lutheran,14
 2024-10-04,Tipton,48,Fayette,0
 2024-10-04,North County,0,Festus,31
 2024-10-04,Northwest (Cedar Hill),7,Fox,49
-2024-10-04,DeSoto,45,Fredericktown,20
+2024-10-04,DeSoto with Kingston,45,Fredericktown,20
 2024-10-04,Ft. Zumwalt North,52,Ft. Zumwalt East,14
 2024-10-04,North Point,35,Ft. Zumwalt South,37
 2024-10-04,Francis Howell North,9,Ft. Zumwalt West,40
@@ -824,17 +790,16 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-04,Oakville,0,Ritenour,38
 2024-10-04,Camdenton,30,Rock Bridge,35
 2024-10-04,Fort Osage,49,Ruskin,6
-2024-10-04,Linn,18,Russellville,69
+2024-10-04,Linn,18,Sarcoxie,69
 2024-10-04,Marceline,8,Salisbury,34
 2024-10-04,Cameron,7,Savannah,62
 2024-10-04,Caruthersville,28,Scott City,0
-2024-10-04,Stockton with Sheldon,57,Sherwood,14
+2024-10-04,Stockton,57,Sherwood,14
 2024-10-04,Poplar Bluff,27,Sikeston,26
 2024-10-04,Ash Grove,34,Skyline,14
 2024-10-04,Vianney,20,SLUH,21
 2024-10-04,Platte County,51,Smithville,14
 2024-10-04,Harrisburg,22,South Callaway,32
-2024-10-04,Maysville with Winston,7,South Harrison,46
 2024-10-04,North Platte,0,South Shelby,38
 2024-10-04,Eldon,15,Southern Boone,39
 2024-10-04,Fair Grove,43,Springfield Catholic,7
@@ -843,17 +808,16 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-04,St. Clair,42,St. James,14
 2024-10-04,Rolla,35,St. Mary's South Side,31
 2024-10-04,Van Horn,20,St. Michael the Archangel,30
-2024-10-04,Bayless with Hancock,21,St. Vincent,56
 2024-10-04,Liberty North,54,Staley,28
 2024-10-04,Hollister,18,Strafford,56
-2024-10-04,University Academy Charter with Ewing Marion Kauffman,21,Summit Christian Academy,24
+2024-10-04,University Academy Charter,21,Summit Christian Academy,24
 2024-10-04,Cabool,6,Thayer,70
 2024-10-04,Francis Howell Central,27,Timberland,14
 2024-10-04,Francis Howell,27,Troy Buchanan,34
 2024-10-04,Raytown,53,Truman,14
 2024-10-04,Farmington,49,Union,21
 2024-10-04,Ste. Genevieve,0,Valle Catholic,53
-2024-10-04,Bowling Green,52,Van-Far,6
+2024-10-04,Bowling Green,52,Van-Far with Community,6
 2024-10-04,Clinton,20,Versailles,6
 2024-10-04,El Dorado Springs,0,Warsaw,61
 2024-10-04,Bolivar,20,West Plains,3
@@ -870,7 +834,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-05,Ladue Horton Watkins,34,Parkway Central,0
 2024-10-05,Parkway South,21,Parkway North,53
 2024-10-05,John Burroughs,45,Priory,7
-2024-10-05,University City,52,Soldan International Studies with Sumner,0
 2024-10-10,Jennings,14,Clayton with Brentwood,20
 2024-10-10,MICDS,66,Lutheran South,19
 2024-10-10,McCluer,18,Parkway Central,12
@@ -881,7 +844,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-11,Riverview Gardens,42,Affton,20
 2024-10-11,Central (Springfield),12,Ash Grove,32
 2024-10-11,East Newton,21,Aurora,26
-2024-10-11,Rock Bridge,49,Battle with Columbia Independent,12
 2024-10-11,Grain Valley,57,Belton,22
 2024-10-11,Park Hill South,17,Blue Springs,61
 2024-10-11,Montgomery County,14,Bowling Green,70
@@ -899,7 +861,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-11,Hollister,12,Clever,28
 2024-10-11,Harrisonville,12,Clinton,0
 2024-10-11,Westran,42,Crest Ridge with Chilhowee,0
-2024-10-11,Hillsboro,35,DeSoto,17
+2024-10-11,Hillsboro,35,DeSoto with Kingston,17
 2024-10-11,Crystal City,22,Duchesne,7
 2024-10-11,West Platte,0,East Buchanan,27
 2024-10-11,Sherwood,20,El Dorado Springs,27
@@ -915,15 +877,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-11,Ft. Zumwalt South,14,Ft. Zumwalt North,35
 2024-10-11,Marshall,42,Fulton,35
 2024-10-11,Milan,38,Gallatin with Tri-County,12
-2024-10-11,Confluence Prep Academy Charter with Grand Center Arts Charter,6,Gateway,31
 2024-10-11,Excelsior Springs,21,Grandview,8
 2024-10-11,Jefferson (Festus),20,Grandview (Hillsboro),12
 2024-10-11,Southern Boone,48,Hallsville,28
 2024-10-11,Moberly,18,Hannibal,56
-2024-10-11,Russellville,14,Harrisburg,55
+2024-10-11,Sarcoxie,14,Harrisburg,55
 2024-10-11,Caruthersville,48,Hayti,16
 2024-10-11,Pattonville,27,Hazelwood Central,0
-2024-10-11,Bayless with Hancock,9,Herculaneum,13
 2024-10-11,Macon,56,Highland,12
 2024-10-11,Bolivar,48,Hillcrest,7
 2024-10-11,Willow Springs,6,Houston,49
@@ -973,8 +933,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-11,Truman,7,Platte County,71
 2024-10-11,Marceline,13,Polo,35
 2024-10-11,West Plains,35,Poplar Bluff,28
-2024-10-11,Father Tolton,56,Portageville,0
-2024-10-11,Orchard Farm,60,Principia with Whitfield,13
+2024-10-11,Father Tolton with Calvary Lutheran,56,Portageville,0
 2024-10-11,Kearney,50,Raytown South,0
 2024-10-11,Carthage,31,Republic,14
 2024-10-11,Holden,26,Richmond,34
@@ -993,13 +952,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-11,Hermann,26,St. Clair,55
 2024-10-11,Holt,7,St. Francis Borgia,21
 2024-10-11,Sullivan,28,St. James,20
-2024-10-11,Miller Career Academy with Vashon,18,St. Pius X (Festus),29
 2024-10-11,Benton,0,St. Pius X (Kansas City),57
 2024-10-11,Cuba,16,St. Vincent,49
 2024-10-11,Fredericktown,19,Ste. Genevieve,35
-2024-10-11,Diamond,8,Stockton with Sheldon,50
+2024-10-11,Diamond,8,Stockton,50
 2024-10-11,Ava,8,Thayer,34
-2024-10-11,Maysville with Winston,22,Trenton,48
 2024-10-11,Ft. Zumwalt West,22,Troy Buchanan,34
 2024-10-11,Central (Park Hills),0,Valle Catholic,50
 2024-10-11,Summit Christian Academy,13,Van Horn,28
@@ -1011,13 +968,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-11,Versailles,14,Windsor,60
 2024-10-11,St. Charles West,28,Winfield,13
 2024-10-11,William Chrisman,20,Winnetonka,42
-2024-10-11,Van-Far,40,Wright City,34
-2024-10-12,Pleasant Hope with Halfway,6,Hogan Prep Academy Charter,56
+2024-10-11,Van-Far with Community,40,Wright City,34
 2024-10-12,Lutheran North,40,Maryville,7
 2024-10-12,Hazelwood East,54,McCluer North,8
 2024-10-12,University City,38,Normandy Collaborative,8
 2024-10-12,Lift for Life Academy Charter,26,Roosevelt,2
-2024-10-12,St. Michael the Archangel,17,University Academy Charter with Ewing Marion Kauffman,15
+2024-10-12,St. Michael the Archangel,17,University Academy Charter,15
 2024-10-17,University City,33,Affton,20
 2024-10-17,Liberty (Wentzville),56,Ft. Zumwalt South,28
 2024-10-17,Seckman,41,Hazelwood West,7
@@ -1027,7 +983,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-17,Louisiana,6,Mark Twain,24
 2024-10-17,Parkway Central,0,Northwest (Cedar Hill),42
 2024-10-18,Marionville,22,Ash Grove,20
-2024-10-18,Cuba,42,Bayless with Hancock,22
 2024-10-18,Cameron,43,Benton,8
 2024-10-18,Hallsville,12,Blair Oaks,56
 2024-10-18,Blue Springs,20,Blue Springs South,30
@@ -1068,7 +1023,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-18,Carrollton,0,Holden,60
 2024-10-18,Springfield Catholic,30,Hollister,16
 2024-10-18,Ste. Genevieve,42,Jefferson (Festus),21
-2024-10-18,Battle with Columbia Independent,33,Jefferson City,13
 2024-10-18,Willard,0,Joplin,35
 2024-10-18,Winnetonka,12,Kearney,56
 2024-10-18,Poplar Bluff,39,Kennett,0
@@ -1082,12 +1036,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-18,Lafayette County,49,Lexington,6
 2024-10-18,Lafayette (Wildwood),42,Lindbergh,28
 2024-10-18,South Callaway,49,Linn,8
-2024-10-18,Confluence Prep Academy Charter with Grand Center Arts Charter,14,Lutheran South,20
 2024-10-18,Lutheran North,71,Lutheran St. Charles,7
 2024-10-18,South Shelby,42,Macon,21
 2024-10-18,Trenton,27,Marceline,29
 2024-10-18,Hannibal,57,Marshall,14
-2024-10-18,East Buchanan,40,Maysville with Winston,8
 2024-10-18,Central (Kansas City),0,McDonald County,42
 2024-10-18,Penney,6,Mid-Buchanan,20
 2024-10-18,Brookfield,18,Milan,0
@@ -1097,7 +1049,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-18,Republic,40,Neosho,0
 2024-10-18,Mt. Vernon,42,Nevada,55
 2024-10-18,Ozark,3,Nixa,48
-2024-10-18,Van-Far,22,North Callaway,42
+2024-10-18,Van-Far with Community,22,North Callaway,42
 2024-10-18,St. Clair,14,North County,33
 2024-10-18,Ft. Zumwalt North,10,North Point,7
 2024-10-18,Southeast,12,Northeast (Kansas City),44
@@ -1109,8 +1061,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-18,Mehlville,25,Parkway South,20
 2024-10-18,Pattonville,27,Parkway West,28
 2024-10-18,Miller,8,Pierce City,34
-2024-10-18,Hayti,62,Pleasant Hope with Halfway,0
-2024-10-18,DeSoto,20,Potosi,13
+2024-10-18,DeSoto with Kingston,20,Potosi,13
 2024-10-18,Gallatin with Tri-County,14,Putnam County,36
 2024-10-18,Park Hill,28,Raymore-Peculiar,13
 2024-10-18,William Chrisman,12,Raytown,54
@@ -1138,15 +1089,15 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-18,Hogan Prep Academy Charter,16,St. Michael the Archangel,56
 2024-10-18,Lafayette (St. Joseph),0,St. Pius X (Kansas City),74
 2024-10-18,Lee's Summit,63,Staley,28
-2024-10-18,Skyline,6,Stockton with Sheldon,54
+2024-10-18,Skyline,6,Stockton,54
 2024-10-18,Clever,14,Strafford,49
 2024-10-18,Owensville,14,Sullivan,49
 2024-10-18,Pembroke Hill,42,Summit Christian Academy,3
 2024-10-18,Ft. Zumwalt West,25,Timberland,20
-2024-10-18,Russellville,0,Tipton,60
+2024-10-18,Sarcoxie,0,Tipton,60
 2024-10-18,Belton,42,Truman,0
 2024-10-18,St. James,12,Union,28
-2024-10-18,University Academy Charter with Ewing Marion Kauffman,20,Van Horn,23
+2024-10-18,University Academy Charter,20,Van Horn,23
 2024-10-18,Clinton,14,Warrensburg,63
 2024-10-18,Orchard Farm,21,Warrenton,42
 2024-10-18,Midway,7,Warsaw,40
@@ -1159,16 +1110,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-18,Butler,14,Windsor,8
 2024-10-18,Fredericktown,41,Windsor (Imperial),38
 2024-10-19,Portageville,20,Caruthersville,55
-2024-10-19,Miller Career Academy with Vashon,14,Jackson,55
 2024-10-19,Riverview Gardens,26,Jennings,20
 2024-10-19,Roosevelt,6,John Burroughs,45
-2024-10-19,Father Tolton,49,KIPP KC Legacy,22
+2024-10-19,Father Tolton with Calvary Lutheran,49,KIPP KC Legacy,22
 2024-10-19,Veritas Christian Academy,17,Malden,50
 2024-10-19,West Plains,50,Marshfield,21
 2024-10-19,Ritenour,37,McCluer North,0
 2024-10-19,Herculaneum,8,Perryville,49
-2024-10-19,Principia with Whitfield,7,Priory,35
-2024-10-19,Kelly,58,Soldan International Studies with Sumner,14
 2024-10-19,Duchesne,7,Westminster Christian Academy,51
 2024-10-24,Willow Springs,8,Ava,54
 2024-10-24,Portageville,27,Central (New Madrid County),28
@@ -1176,15 +1124,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-24,Kirkwood,58,Hazelwood Central,0
 2024-10-24,Lutheran St. Charles,0,Jefferson City,35
 2024-10-24,University City,12,Jennings,8
-2024-10-24,Stockton with Sheldon,14,Pierce City,22
+2024-10-24,Stockton,14,Pierce City,22
 2024-10-24,Owensville,7,St. Clair,63
 2024-10-24,North County,35,Sullivan,8
-2024-10-24,Scotland County,10,Van-Far,28
+2024-10-24,Scotland County,10,Van-Far with Community,28
 2024-10-24,Francis Howell Central,13,Washington,34
 2024-10-25,Cole Camp,6,Adrian,48
 2024-10-25,Cassville,21,Aurora,11
-2024-10-25,Troy Buchanan,49,Battle with Columbia Independent,28
-2024-10-25,Windsor (Imperial),24,Bayless with Hancock,8
 2024-10-25,Ruskin,20,Belton,27
 2024-10-25,Chillicothe,13,Benton,27
 2024-10-25,Liberty North,31,Blue Springs,21
@@ -1195,7 +1141,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-25,El Dorado Springs,0,Butler,42
 2024-10-25,Hallsville,36,California,42
 2024-10-25,Southeast,0,Camdenton,70
-2024-10-25,University Academy Charter with Ewing Marion Kauffman,20,Cameron,42
+2024-10-25,University Academy Charter,20,Cameron,42
 2024-10-25,Lutheran North,50,Cardinal Ritter,48
 2024-10-25,Neosho,20,Carthage,42
 2024-10-25,Ste. Genevieve,20,Caruthersville,42
@@ -1213,7 +1159,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-25,Windsor,51,Crest Ridge with Chilhowee,16
 2024-10-25,Grandview (Hillsboro),33,Crystal City,40
 2024-10-25,Perryville,34,Cuba,18
-2024-10-25,Herculaneum,6,DeSoto,43
+2024-10-25,Herculaneum,6,DeSoto with Kingston,43
 2024-10-25,Scott City,7,Dexter,62
 2024-10-25,Skyline,12,Diamond,30
 2024-10-25,Fulton,22,Duchesne,6
@@ -1221,7 +1167,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-25,Fredericktown,0,East Prairie,39
 2024-10-25,Kearney,56,Excelsior Springs,0
 2024-10-25,Strafford,11,Fair Grove,26
-2024-10-25,St. Michael the Archangel,28,Father Tolton,29
+2024-10-25,St. Michael the Archangel,28,Father Tolton with Calvary Lutheran,29
 2024-10-25,Ladue Horton Watkins,10,Fox,27
 2024-10-25,Rock Bridge,28,Francis Howell,21
 2024-10-25,Ft. Zumwalt East,27,Francis Howell North,20
@@ -1254,13 +1200,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-25,Midway,36,Lincoln,8
 2024-10-25,KIPP KC Legacy,22,Lone Jack with Kingsville,6
 2024-10-25,Montgomery County,32,Louisiana,14
-2024-10-25,Principia with Whitfield,7,Lutheran South,42
 2024-10-25,Hayti,46,Malden,22
 2024-10-25,Brookfield,42,Marceline,0
 2024-10-25,Bowling Green,64,Mark Twain,12
 2024-10-25,Lafayette (Wildwood),38,Marquette,16
 2024-10-25,Smith-Cotton,41,Marshall,0
-2024-10-25,Polo,42,Maysville with Winston,8
 2024-10-25,East Newton,35,McDonald County,33
 2024-10-25,Lindbergh,56,Mehlville,21
 2024-10-25,MICDS,49,Mexico,7
@@ -1279,11 +1223,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-25,Van Horn,26,Pembroke Hill,43
 2024-10-25,Raytown,13,Platte County,55
 2024-10-25,Nevada,21,Pleasant Hill,46
-2024-10-25,Warsaw,68,Pleasant Hope with Halfway,8
 2024-10-25,St. Charles West,7,Potosi,19
 2024-10-25,Rockwood Summit,30,Ritenour,24
 2024-10-25,Parkview,18,Rolla,48
-2024-10-25,Fayette,34,Russellville,28
+2024-10-25,Fayette,34,Sarcoxie,28
 2024-10-25,Cabool,6,Salem,36
 2024-10-25,Ash Grove,20,Sarcoxie,18
 2024-10-25,St. Pius X (Kansas City),49,Savannah,21
@@ -1312,20 +1255,16 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-10-25,Veritas Christian Academy,13,Winfield,48
 2024-10-25,Smithville,43,Winnetonka,7
 2024-10-25,North Callaway,46,Wright City,42
-2024-10-26,Confluence Prep Academy Charter with Grand Center Arts Charter,0,John Burroughs,42
 2024-10-26,Parkway North,60,McCluer,6
-2024-10-26,Roosevelt,6,Miller Career Academy with Vashon,26
 2024-10-26,Affton,21,Normandy Collaborative,18
 2024-10-26,Clayton with Brentwood,0,Riverview Gardens,20
-2024-10-26,Gateway,54,Soldan International Studies with Sumner,0
 2024-10-26,St. Dominic,20,Westminster Christian Academy,28
-2024-10-31,Maysville with Winston,27,Gallatin with Tri-County,20
 2024-10-31,Lathrop,0,Mid-Buchanan,58
 2024-11-01,Louisiana,46,Veritas Christian Academy,3
 2024-11-01,Miller,61,Cabool,0
 2024-11-01,Skyline,34,Lincoln,56
 2024-11-01,Linn,0,Crest Ridge with Chilhowee,35
-2024-11-01,Cole Camp,30,Russellville,22
+2024-11-01,Cole Camp,30,Sarcoxie,22
 2024-11-01,Kelly,36,Central (New Madrid County),12
 2024-11-01,Portageville,7,Caruthersville,40
 2024-11-01,Scott City,29,East Prairie,49
@@ -1333,13 +1272,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-11-01,Montgomery County,12,Bowling Green,52
 2024-11-01,Priory,13,Jefferson (Festus),35
 2024-11-01,El Dorado Springs,7,Sarcoxie,52
-2024-11-01,Pleasant Hope with Halfway,0,Lamar,62
-2024-11-01,Diamond,28,Stockton with Sheldon,43
+2024-11-01,Diamond,28,Stockton,43
 2024-11-01,Butler,42,Sherwood,6
 2024-11-01,Hogan Prep Academy Charter,8,KIPP KC Legacy,52
 2024-11-01,Lone Jack with Kingsville,0,Holden,46
 2024-11-01,South Callaway,42,North Callaway,32
-2024-11-01,Lexington,8,Father Tolton,56
+2024-11-01,Lexington,8,Father Tolton with Calvary Lutheran,56
 2024-11-01,Carrollton,6,Centralia,44
 2024-11-01,Willow Springs,12,Fair Grove,59
 2024-11-01,Clever,7,Thayer,37
@@ -1353,7 +1291,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-11-01,Potosi,21,Fredericktown,23
 2024-11-01,Kennett,14,Central (Park Hills),30
 2024-11-01,Herculaneum,20,Ste. Genevieve,43
-2024-11-01,Principia with Whitfield,20,St. Clair,56
 2024-11-01,St. James,33,Cuba,26
 2024-11-01,Buffalo,7,Mt. Vernon,62
 2024-11-01,Salem,8,Mountain Grove,42
@@ -1366,26 +1303,23 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-11-01,California,21,Southern Boone,34
 2024-11-01,Versailles,14,Boonville,54
 2024-11-01,Eldon,31,Knob Noster with Leeton,33
-2024-11-01,University Academy Charter with Ewing Marion Kauffman,12,Summit Christian Academy,21
+2024-11-01,University Academy Charter,12,Summit Christian Academy,21
 2024-11-01,Central (Kansas City),0,St. Michael the Archangel,42
 2024-11-01,Clinton,0,Oak Grove,30
 2024-11-01,Benton,12,Cameron,48
 2024-11-01,Lafayette (St. Joseph),13,Maryville,48
 2024-11-01,Northeast (Kansas City),6,Chillicothe,58
-2024-11-01,DeSoto,21,North County,31
+2024-11-01,DeSoto with Kingston,21,North County,31
 2024-11-01,Windsor (Imperial),8,Perryville,26
 2024-11-01,Sikeston,22,Hillsboro,55
 2024-11-01,Roosevelt,0,Union,34
 2024-11-01,Affton,21,Sullivan,55
-2024-11-01,Bayless with Hancock,6,Pacific,56
 2024-11-01,Ft. Zumwalt South,16,Osage,50
 2024-11-01,Mexico,21,Kirksville,14
 2024-11-01,Holt,14,Hannibal,50
 2024-11-01,Marshfield,14,Logan-Rogersville,34
 2024-11-01,McDonald County,13,Carl Junction,18
 2024-11-01,Monett,24,Bolivar,48
-2024-11-01,Confluence Prep Academy Charter with Grand Center Arts Charter,32,Jennings,48
-2024-11-01,Soldan International Studies with Sumner,6,Miller Career Academy with Vashon,50
 2024-11-01,Normandy Collaborative,14,University City,41
 2024-11-01,Ft. Zumwalt East,60,Clayton with Brentwood,14
 2024-11-01,Lutheran St. Charles,26,Orchard Farm,48
@@ -1409,7 +1343,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-11-01,Hillcrest,19,Parkview,18
 2024-11-01,McCluer,0,MICDS,49
 2024-11-01,McCluer North,0,Chaminade College Prep,32
-2024-11-01,Battle with Columbia Independent,19,Ft. Zumwalt West,40
 2024-11-01,Francis Howell North,7,Liberty (Wentzville),49
 2024-11-01,Timberland,7,North Point,41
 2024-11-01,Raytown,6,Neosho,42
@@ -1443,7 +1376,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-11-08,Marceline,13,Salisbury,24
 2024-11-08,Cole Camp,8,Westran,50
 2024-11-08,Fayette,6,Harrisburg,16
-2024-11-08,Maysville with Winston,0,Penney,43
 2024-11-08,Polo,19,West Platte,49
 2024-11-08,North Platte,26,Milan,6
 2024-11-08,Scotland County,7,Putnam County,14
@@ -1452,11 +1384,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-11-08,St. Pius X (Festus),19,Hermann,26
 2024-11-08,Jefferson (Festus),12,Bowling Green,60
 2024-11-08,Sarcoxie,0,Warsaw,39
-2024-11-08,Stockton with Sheldon,8,Lamar,50
+2024-11-08,Stockton,8,Lamar,50
 2024-11-08,Butler,6,Pembroke Hill,49
 2024-11-08,Holden,18,KIPP KC Legacy,26
 2024-11-08,South Callaway,12,Lafayette County,42
-2024-11-08,Centralia,20,Father Tolton,37
+2024-11-08,Centralia,20,Father Tolton with Calvary Lutheran,37
 2024-11-08,Thayer,26,Fair Grove,48
 2024-11-08,Houston,0,Liberty (Mountain View),42
 2024-11-08,Macon,19,South Shelby,48
@@ -1525,9 +1457,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-11-08,Liberty North,10,Liberty,13
 2024-11-08,Park Hill South,7,Park Hill,54
 2024-11-08,North Kansas City,20,Oak Park,60
-2024-11-09,Hayti,6,Van-Far,54
+2024-11-09,Hayti,6,Van-Far with Community,54
 2024-11-09,St. Clair,9,John Burroughs,35
-2024-11-09,University City,11,Miller Career Academy with Vashon,16
 2024-11-15,Charleston,34,Crystal City,36
 2024-11-15,Pierce City,7,Marionville,26
 2024-11-15,Ash Grove,0,Adrian,27
@@ -1539,7 +1470,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-11-15,Bowling Green,28,Hermann,20
 2024-11-15,Lamar,15,Warsaw,13
 2024-11-15,KIPP KC Legacy,6,Pembroke Hill,36
-2024-11-15,Father Tolton,41,Lafayette County,82
+2024-11-15,Father Tolton with Calvary Lutheran,41,Lafayette County,82
 2024-11-15,Liberty (Mountain View),14,Fair Grove,42
 2024-11-15,Monroe City,0,South Shelby,6
 2024-11-15,Mid-Buchanan,26,Brookfield,14
@@ -1554,7 +1485,6 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-11-15,Pacific,14,Gateway,28
 2024-11-15,Hannibal,28,Warrenton,42
 2024-11-15,Bolivar,21,West Plains,24
-2024-11-15,Miller Career Academy with Vashon,0,Lutheran North,80
 2024-11-15,Orchard Farm,14,Parkway North,46
 2024-11-15,Warrensburg,38,Pleasant Hill,35
 2024-11-15,Savannah,7,Kearney,34
@@ -1574,7 +1504,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2024-11-15,Rock Bridge,43,Troy Buchanan,19
 2024-11-15,Liberty,28,Blue Springs South,7
 2024-11-15,Oak Park,21,Park Hill,31
-2024-11-16,Van-Far,8,St. Vincent,49
+2024-11-16,Van-Far with Community,8,St. Vincent,49
 2024-11-16,John Burroughs,10,Lift for Life Academy Charter,14
 2024-11-22,Crystal City,0,St. Vincent,42
 2024-11-22,Adrian,17,Marionville,16
